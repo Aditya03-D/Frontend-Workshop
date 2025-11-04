@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import './App.css'
-import TodoItem from './TodoItem'; // We'll add this soon
+import {Link, Outlet} from 'react-router-dom'
 
 const MOCK_TODOS = [
   { id: 1, text: "Learn React", isCompleted: false },
@@ -57,18 +57,15 @@ function App() {
         <button>Add</button>
       </form>
 
-      <h2>Tasks:</h2>
-      <ul>
-        {todos.map(todo => (
-          <TodoItem
-            key={todo.id}
-            id={todo.id} // Pass the id
-            text={todo.text}
-            isCompleted={todo.isCompleted}
-            onToggle={toggleTodo} // Pass the function
-          />
-        ))}
-      </ul>
+      <nav>
+        <Link to="/">All</Link> | 
+        <Link to="/active">Active</Link> | 
+        <Link to="/completed">Completed</Link>
+      </nav>
+
+      <hr />
+      
+      <Outlet context={{ todos, toggleTodo }} />
     </div>
   )
 }
