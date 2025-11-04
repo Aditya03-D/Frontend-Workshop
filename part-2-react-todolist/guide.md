@@ -173,6 +173,16 @@ Use this guide if you get stuck on a task or want a detailed walkthrough.
     }
     ```
 
+7.  Make sure you now are mapping the state todos instead of the original hardcoded MOCK_TODOS.
+    ```jsx
+    <ul>
+        {todos.map(todo => (
+          <TodoItem
+            /* ... */
+          />
+        ))}
+      </ul>
+    ```
 ---
 
 ###  Guide: Task 4 (Add Routing)
