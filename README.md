@@ -33,13 +33,13 @@ npm -v
 
 git --version
 # You should see something like: git version 2.43.0
-````
+```
 
 If you see version numbers, you're all set\!
 
 -----
 
-## 📂 2. How to Use This Repo
+##  2. How to Use This Repo
 
 ### 1\. Get the Code
 
@@ -50,7 +50,7 @@ git clone https://github.com/Aditya03-D/Frontend-Workshop.git
 ```
 
 
-### 2\. Understand the Branches
+### 2. Understand the Branches
 
 This repository uses two "branches" (versions):
 
@@ -71,7 +71,7 @@ git checkout main
 
 -----
 
-## 🗓️ 3. Workshop Plan
+##  3. Workshop Plan
 
 We'll be moving from static layouts to a fully dynamic application.
 
