@@ -36,7 +36,7 @@ If you see the Vite + React page in your browser, you've successfully set up the
 
 Let's clean up the demo content so we can start fresh.
 
-1.  **`src/App.jsx`**: Delete *everything* inside and replace it with a basic "Hello World":
+1.  **`src/App.jsx`**: Delete *everything* inside and replace it with a basic heading:
     ```jsx
     export default function App() {
       return (
