@@ -11,6 +11,13 @@ This file contains the **setup** instructions and the **goals** for each task. I
 We will use **Vite** (pronounced "veet"), a lightning-fast tool, to create our React project.
 
 1.  Make sure you are in this directory (`part-2-react-todo-starter`) in your terminal.
+    Create a **new folder** for your project and move into it:
+    ```bash
+    mkdir todo-app
+    cd todo-app
+    ```
+    (You can name `todo-app` anything you like, but the rest of the instructions will assume this name.)
+
 2.  Run the Vite creation command:
     ```bash
     npm create vite@latest
