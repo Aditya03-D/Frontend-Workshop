@@ -36,4 +36,4 @@ Grid is for arranging items in two dimensions (rows *and* columns). It's perfect
 
 Once you feel confident in your ability to arrange items on a page, we're ready for the exciting part!
 
-Head back to the root folder and find the [**`part-2-react-todo-starter`**](../part-2-react-todo-starter) directory to begin building our React app.
+Head back to the root folder and find the [**`part-2-react-todolist`**](../part-2-react-todo-starter) directory to begin building our React app.
