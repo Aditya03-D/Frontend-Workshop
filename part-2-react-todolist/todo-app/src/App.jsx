@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import './App.css'
 import {Link, Outlet} from 'react-router-dom'
 
@@ -12,9 +12,20 @@ function App() {
 
   const appTitle = "My To-Do List";
 
-  const [todos, setTodos] = useState(MOCK_TODOS);
+  const [todos, setTodos] = useState(() => {
+    // This function now runs to get the initial state
+    const savedTodos = localStorage.getItem('todos');
+    if (savedTodos) {
+      return JSON.parse(savedTodos);
+    } else {
+      return []; // Start with an empty list
+    }
+  });
   const [newTaskText, setNewTaskText] = useState('')
 
+  useEffect(() => {
+    localStorage.setItem('todos', JSON.stringify(todos));
+  }, [todos]); // The [todos] dependency array
 
   function addTask(e) {
     e.preventDefault(); // Stop page refresh
