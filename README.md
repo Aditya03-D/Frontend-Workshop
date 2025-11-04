@@ -1,13 +1,18 @@
 
 # Frontend Workshop!
 
-Welcome! This repository contains all the starter code and instructions for our frontend development workshop. We'll start by mastering modern CSS layouts and then use that knowledge to build a complete, interactive React application from scratch.
+## ⭐ This is the Solution Branch! ⭐
+
+This branch contains the **final, completed code** for the entire workshop. Use this to check your work or review the concepts after the event.
+
+If you are looking for the **starter code**, please switch to the `main` branch:
+`git checkout main`
 
 ---
 
-## 1. Pre-Workshop Setup (Critical!)
+##  1. Pre-Workshop Setup (For Reference)
 
-You **must** complete these steps *before* the workshop to ensure you're ready to start coding.
+This was the setup required *before* the workshop.
 
 ### 1. Install a Code Editor
 We'll be using **Visual Studio Code (VS Code)**.
@@ -32,38 +37,19 @@ npm -v
 # You should see something like: v10.5.0
 
 git --version
-# You should see something like: git version 2.43.0
+# YouCSS-exercises/ version 2.43.0
 ```
-
-If you see version numbers, you're all set\!
 
 -----
 
 ##  2. How to Use This Repo
 
-### 1\. Get the Code
-
-"Clone" (download) this repository to your computer. Run this command in your terminal:
-
-```bash
-git clone https://github.com/Aditya03-D/Frontend-Workshop.git
-```
-
-
-### 2. Understand the Branches
-
 This repository uses two "branches" (versions):
 
-  * `main` (This branch): This is the **starter code**. It has all the files you need to *begin* the exercises. This is the branch we will use during the workshop.
-  * `solution`: This branch contains the **final, completed code** for the entire workshop. If you get stuck or want to review the answer *after* the workshop, you can switch to this branch.
+  * `main`: This is the **starter code**. It has all the files you need to *begin* the exercises.
+  * `solution` (This branch): This branch contains the **final, completed code** for the entire workshop.
 
-To see the solution branch (don't peek yet\!):
-
-```bash
-git checkout solution
-```
-
-To switch back to the starter code:
+To switch back to the starter code branch:
 
 ```bash
 git checkout main
@@ -73,7 +59,7 @@ git checkout main
 
 ##  3. Workshop Plan
 
-We'll be moving from static layouts to a fully dynamic application.
+This was our plan for the workshop:
 
 1.  **Part 1: Modern CSS Layouts**
       * Mastering **Flexbox**
@@ -85,4 +71,4 @@ We'll be moving from static layouts to a fully dynamic application.
       * **Task 4: Add Routing** (React Router)
       * **Task 5: Add Side Effects** (`useEffect` & `localStorage`)
 
-Let's get building\!
+<!-- end list -->
